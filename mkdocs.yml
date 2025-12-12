@@ -1,0 +1,28 @@
+site_name: Guía de Introducción a Docker
+site_description: Documentación técnica sobre los fundamentos de Docker para desarrolladores.
+site_author: Joan Talens y Carles Leal
+
+docs_dir: 'md'
+site_dir: 'docs'
+
+theme:
+  name: 'material'
+  palette:
+    primary: 'blue'
+    accent: 'light blue'
+  logo: 'Imagenes/BallenaDocker.png'
+  favicon: 'Imagenes/BallenaDocker.png'
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+
+nav:
+  - Inicio: index.md
+  - Fundamentos:
+      - Conceptos Clave: conceptos.md
+      - Comandos Básicos: comandos.md
+  - Construyendo Imágenes: dockerfile.md
